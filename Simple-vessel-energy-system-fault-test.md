@@ -1,1 +1,2 @@
 Down below represented a scheme of simplified marine energy system. At certain moment, after synchronization of synchronous generators fires short circuit.
+![AZaza](https://pp.userapi.com/c624016/v624016318/32d4a/TEKasIKhh-c.jpg)
