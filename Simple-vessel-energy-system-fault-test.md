@@ -1,2 +1,13 @@
 Down below represented a scheme of simplified marine energy system. At certain moment, after synchronization of synchronous generators fires short circuit.
-![AZaza](https://pp.userapi.com/c624016/v624016318/32d4a/TEKasIKhh-c.jpg)
+
+![](https://sun9-6.userapi.com/c840421/v840421827/710f8/vIeizpWRWZE.jpg)
+Main window.
+
+![](https://sun9-7.userapi.com/c840421/v840421827/71101/aTsp126jrH8.jpg)
+Master diesel generator.
+
+![](https://sun9-5.userapi.com/c840421/v840421827/71123/0mWKYk0joeQ.jpg)
+Control system of master diesel engine.
+
+![](https://sun9-7.userapi.com/c840421/v840421827/7112c/1iKOUybkybY.jpg)
+Control system of master synchronous generator.
