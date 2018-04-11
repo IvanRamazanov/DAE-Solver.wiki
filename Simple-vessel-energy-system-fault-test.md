@@ -34,4 +34,4 @@ Down below you can see results of simulation. On picture, you can recognize a sh
 Master generator current.
 
 ![slave i](https://pp.userapi.com/c847216/v847216473/211af/cjyzA2fm6dc.jpg)
-Master generator current.
+Slave generator current.
