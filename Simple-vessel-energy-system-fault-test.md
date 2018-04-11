@@ -1,29 +1,37 @@
 Down below represented a scheme of simplified marine energy system. At certain moment, after synchronization of synchronous generators fires short circuit. On the picture, Subsystem2 block represents master diesel generator and Subsystem21 block represents slave diesel generator that synchronize with master.
 
 
-![](https://sun9-6.userapi.com/c840421/v840421827/710f8/vIeizpWRWZE.jpg)
+![Main](https://pp.userapi.com/c847216/v847216473/2115d/f50tvdkRUmM.jpg)
 Main window.
 
 
-![](https://sun9-7.userapi.com/c840421/v840421827/71101/aTsp126jrH8.jpg)
+![Master gen](https://pp.userapi.com/c847216/v847216473/21166/HrDaD2lIhnU.jpg)
 Master diesel generator.
 
 
-![](https://sun9-5.userapi.com/c840421/v840421827/71123/0mWKYk0joeQ.jpg)
+![master diesel](https://pp.userapi.com/c847216/v847216473/21177/BTOojcXOmeQ.jpg)
 Control system of master diesel engine.
 
 
-![](https://sun9-7.userapi.com/c840421/v840421827/7112c/1iKOUybkybY.jpg)
+![master sg](https://pp.userapi.com/c847216/v847216473/21189/zRz01-62puU.jpg)
 Control system of master synchronous generator.
 
 
-![](https://sun9-2.userapi.com/c840421/v840421827/7111b/W66EZflDtMI.jpg)
+![slave](https://pp.userapi.com/c847216/v847216473/21180/eY3YmcP8u6w.jpg)
 Slave diesel generator.
 
 
-![](https://sun9-5.userapi.com/c840421/v840421827/71123/0mWKYk0joeQ.jpg)
+![slave diesel](https://pp.userapi.com/c847216/v847216473/21191/rr6Hf4QIYQA.jpg)
 Control system of slave diesel engine.
 
 
-![](https://sun9-7.userapi.com/c840421/v840421827/7112c/1iKOUybkybY.jpg)
+![slave sg](https://pp.userapi.com/c847216/v847216473/21189/zRz01-62puU.jpg)
 Control system of slave synchronous generator.
+
+Down below you can see results of simulation. On picture, you can recognize a short circuit event at 60th second of simulation.
+
+![master i](https://pp.userapi.com/c847216/v847216473/211a5/lezrHLEHGng.jpg)
+Master generator current.
+
+![slave i](https://pp.userapi.com/c847216/v847216473/211af/cjyzA2fm6dc.jpg)
+Master generator current.
