@@ -1,4 +1,4 @@
-Down below represented a scheme of simplified marine energy system. At certain moment, after synchronization of synchronous generators fires short circuit. On the picture, Subsystem2 block represents master diesel generator and Subsystem21 block represents slave diesel generator that synchronize with master.
+Down below represented a scheme of simplified marine energy system. At certain moment, after synchronization of synchronous generators fires short circuit. On the picture, 'Master generator' block represents master diesel generator and 'Slave generator' block represents slave diesel generator that synchronize with master.
 
 
 ![Main](https://pp.userapi.com/c847216/v847216473/2115d/f50tvdkRUmM.jpg)
